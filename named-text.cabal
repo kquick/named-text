@@ -78,7 +78,7 @@ library
     exposed-modules:  Data.Name
     other-modules:    Data.Name.Internal
     if flag(with-json)
-      build-depends: aeson >= 1.5 && < 2.3
+      build-depends: aeson >= 1.5 && < 2.4
       exposed-modules: Data.Name.JSON
 
 
@@ -101,5 +101,5 @@ test-suite namedTests
                     , text
                     , unordered-containers
     if flag(with-json)
-      build-depends: aeson >= 1.5 && < 2.3
+      build-depends: aeson >= 1.5 && < 2.4
                    , bytestring

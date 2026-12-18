@@ -1,5 +1,9 @@
 # Revision history for named-text
 
+## 1.2.6.0 -- 2026-12-17
+
+* Updated constraints to allow aeson 2.3 (by: Mika Tammi).
+
 ## 1.2.5.0 -- 2026-08-23
 
 * Added `NameUtilities` class, which defines the following methods:

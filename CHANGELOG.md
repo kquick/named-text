@@ -1,5 +1,9 @@
 # Revision history for named-text
 
+
+## Planned for NEXT release
+
+
 ## 1.2.6.0 -- 2026-12-17
 
 * Updated constraints to allow aeson 2.3 (by: Mika Tammi).

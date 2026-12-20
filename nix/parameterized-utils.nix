@@ -25,5 +25,5 @@ mkDerivation {
   ];
   homepage = "https://github.com/GaloisInc/parameterized-utils";
   description = "Classes and data structures for working with data-kind indexed types";
-  license = lib.licenses.bsd3;
+  license = lib.meta.getLicenseFromSpdxId "BSD-3-Clause";
 }

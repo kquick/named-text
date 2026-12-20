@@ -5,7 +5,7 @@
 }:
 mkDerivation {
   pname = "named-text";
-  version = "1.2.5.0";
+  version = "1.2.6.0";
   src = ./..;
   libraryHaskellDepends = [
     aeson base deepseq hashable prettyprinter sayable template-haskell
@@ -17,5 +17,5 @@ mkDerivation {
     unordered-containers
   ];
   description = "A parameterized named text type and associated functionality";
-  license = lib.licenses.isc;
+  license = lib.meta.getLicenseFromSpdxId "ISC";
 }

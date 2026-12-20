@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792849693,
-        "narHash": "sha256-Wpoie6O7n/37bK47EtwxOgkQRSfaI2Ywb7cElIN2ZNY=",
+        "lastModified": 1793052021,
+        "narHash": "sha256-hJgTQmiGMqkC/F0z5bmDCkmTY3ebRs+oH40jfKlRCQw=",
         "owner": "kquick",
         "repo": "nix-levers",
-        "rev": "ab48a7c89b2e79a81fb8c7881373bd95f17edef1",
+        "rev": "fd51d798e37697c69b0379869a8a066aca74e756",
         "type": "github"
       },
       "original": {
@@ -117,11 +117,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792935510,
-        "narHash": "sha256-CVCpTLRVlSxguHySg0AQP+DwkcB5dxmcyELg3aDxqN0=",
+        "lastModified": 1797695383,
+        "narHash": "sha256-2gE7L/vUqP14/0lP5CFZFga2JoNJmhDIqIOfa+uR2eo=",
         "owner": "kquick",
         "repo": "tasty-checklist",
-        "rev": "70125813358f05d8d8f22f6a5cf1291e31a59f2f",
+        "rev": "eccd2bc5285af778880f8986bbc34f089798c3e6",
         "type": "github"
       },
       "original": {
